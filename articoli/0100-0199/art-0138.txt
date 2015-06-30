@@ -1,7 +1,7 @@
 Art. 138
 (Danno biologico per lesioni di non lieve entita')
 
-1. Con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei Ministri, su proposta del Ministro della salute, di concerto con il Ministro delle attivita' produttive, con il Ministro del lavoro e delle politiche sociali e con il Ministro della giustizia, si provvede alla predisposizione di una specifica tabella unica su tutto il territorio della Repubblica:
+1. Con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei Ministri, su proposta del Ministro della salute, di concerto con il Ministro dello sviluppo economico, con il Ministro del lavoro e delle politiche sociali e con il Ministro della giustizia, si provvede alla predisposizione di una specifica tabella unica su tutto il territorio della Repubblica:
 a) delle menomazioni alla integrita' psicofisica comprese tra dieci e cento punti;
 b) del valore pecuniario da attribuire ad ogni singolo punto di invalidita' comprensiva dei coefficienti di variazione corrispondenti all'eta' del soggetto leso.
 2. La tabella unica nazionale e' redatta secondo i seguenti principi e criteri:
@@ -11,4 +11,4 @@ c) il valore economico del punto e' funzione crescente della percentuale di inva
 d) il valore economico del punto e' funzione decrescente dell'eta' del soggetto, sulla base delle tavole di mortalita' elaborate dall'ISTAT, al tasso di rivalutazione pari all'interesse legale;
 e) il danno biologico temporaneo inferiore al cento per cento e' determinato in misura corrispondente alla percentuale di inabilita' riconosciuta per ciascun giorno.
 3. Qualora la menomazione accertata incida in maniera rilevante su specifici aspetti dinamico-relazionali personali, l'ammontare del danno determinato ai sensi della tabella unica nazionale puo' essere aumentato dal giudice sino al trenta per cento, con equo e motivato apprezzamento delle condizioni soggettive del danneggiato.
-4. Gli importi stabiliti nella tabella unica nazionale sono aggiornati annualmente, con decreto del Ministro delle attivita' produttive, in misura corrispondente alla variazione dell'indice nazionale dei prezzi al consumo per le famiglie di operai ed impiegati accertata dall'ISTAT.
+4. Gli importi stabiliti nella tabella unica nazionale sono aggiornati annualmente, con decreto del Ministro dello sviluppo economico, in misura corrispondente alla variazione dell'indice nazionale dei prezzi al consumo per le famiglie di operai ed impiegati accertata dall'ISTAT.
